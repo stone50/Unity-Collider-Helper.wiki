@@ -1,4 +1,4 @@
-# `GetBoxColliderVertices()`
+# `GetBoxColliderVertices2D()`
 
 ## `Vector2[] GetBoxColliderVertices2D(BoxCollider2D collider)`
 
